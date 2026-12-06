@@ -1,0 +1,41 @@
+# 二进制与设备专属数据一律不进仓库
+*.bin
+*.img
+*.UPG
+*.upg
+*.exe
+*.dll
+*.rar
+*.zip
+*.7z
+
+# 设备备份（含序列号 / 校准 / 配对列表）
+nvp_backup_*
+*_backup_*
+bak_*
+snap_*
+p2_*.bin
+p3_*.bin
+
+# 日志与临时文件
+*.log
+_t*.bin
+_w.bin
+_v*.bin
+_alive.bin
+_rb.bin
+_cl7.bin
+_a.bin
+GPT.bin
+part_*.bin
+t.bin
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# 系统
+Thumbs.db
+desktop.ini
+.DS_Store
