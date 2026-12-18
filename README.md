@@ -271,3 +271,12 @@ python tools/clear_ufn.py
 ## License
 
 MIT（仅适用于本仓库的脚本与文档）
+
+---
+
+## 联系
+
+- 邮箱：`vkfy4t66tj@privaterelay.appleid.com`
+- Issue：https://github.com/moonlitkang/nw-a45-unbrick/issues/new
+
+有问题、建议或想交流，发邮件或提 Issue 都行。
